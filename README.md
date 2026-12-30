@@ -1,3 +1,21 @@
+<div align="center">
+
+# 🎙️ JANSEVA VOICE
+### *"Awaaz Aapki, Seva Sabki."*
+
+![React](https://shields.io)
+![Vite](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![FastAPI](https://shields.io)
+![SQLite](https://shields.io)
+
+> ⚠️ **Hackathon MVP — Not an official government portal.**
+
+[Features](#4-key-features) • [Architecture](#5-architecture) • [Setup](#7-setup-instructions-for-windows) • [Demo Data](#10-demo-data-explanation)
+
+</div>
+
+---
 # JANSEVA VOICE — *"Awaaz Aapki, Seva Sabki."*
 
 A multilingual, voice-first civic assistance and grievance accountability hackathon MVP built with React, Vite, Tailwind CSS, Web Speech API, and an optional FastAPI + SQLite backend.
