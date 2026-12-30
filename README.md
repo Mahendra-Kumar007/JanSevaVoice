@@ -5,22 +5,19 @@
 
 ![React](https://shields.io)
 ![Vite](https://shields.io)
-![Tailwind CSS](https://shields.io)
+![Tailwind](https://shields.io)
 ![FastAPI](https://shields.io)
 ![SQLite](https://shields.io)
 
 > ⚠️ **Hackathon MVP — Not an official government portal.**
 
-[Features](#4-key-features) • [Architecture](#5-architecture) • [Setup](#7-setup-instructions-for-windows) • [Demo Data](#10-demo-data-explanation)
+[Features](#-4-key-features) • [Architecture](#-5-architecture) • [Setup](#-7-setup-instructions-for-windows) • [Demo Data](#-10-demo-data-explanation)
 
 </div>
 
 ---
-# JANSEVA VOICE — *"Awaaz Aapki, Seva Sabki."*
 
 A multilingual, voice-first civic assistance and grievance accountability hackathon MVP built with React, Vite, Tailwind CSS, Web Speech API, and an optional FastAPI + SQLite backend.
-
----
 
 ## 1. Problem Statement
 Ordinary citizens often struggle to discover relevant government welfare schemes, draft clear public grievances across language barriers, track which department or officer is responsible for a pending issue, and understand when or how to escalate delayed complaints without getting lost in fragmented portals.
